@@ -2,6 +2,10 @@
 
 # Laravel Rust How It Works
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-how-it-works?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-how-it-works/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-how-it-works/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-how-it-works/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-how-it-works?style=flat-square)](LICENSE.md)
+
 "How it works" steps for [Laravel for Rust](https://laravel.com/rust):
 
 - **Steps** in a `how_it_works_steps` table: an optional icon, a title and a description, an `order` and an `is_active` flag.
