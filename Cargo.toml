@@ -1,0 +1,21 @@
+[package]
+name = "jeffersongoncalves-laravel-rust-how-it-works"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "\"How it works\" steps for Laravel for Rust: icon, translatable title/description stored as locale JSON maps, active/ordered scopes and locale fallback"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-how-it-works"
+keywords = ["laravel", "how-it-works", "steps", "translatable", "cms"]
+
+[lib]
+name = "laravel_rust_how_it_works"
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
